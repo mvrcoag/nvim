@@ -20,3 +20,6 @@ map("t", "<Esc>", "<C-\\><C-n>")
 map("n", "<leader>e", ":Ex<CR>", opts)
 
 map("n", "<leader>df", ":DiffviewOpen<CR>", opts)
+
+map("n", "<leader>tn", ":tabnew<CR>", opts)
+map("n", "<leader>tc", ":tabclose<CR>", opts)
