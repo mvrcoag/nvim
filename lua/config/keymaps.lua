@@ -18,3 +18,5 @@ map("n", "<leader>sh", ":split<CR>", opts)
 map("t", "<Esc>", "<C-\\><C-n>")
 
 map("n", "<leader>e", ":Ex<CR>", opts)
+
+map("n", "<leader>df", ":DiffviewOpen<CR>", opts)
